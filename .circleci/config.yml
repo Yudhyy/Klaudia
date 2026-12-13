@@ -8,7 +8,7 @@ workflows:
   select-checks:
     jobs:
       - path-filtering/filter:
-          base-revision: development
+          base-revision: main
           config-path: .circleci/continue.yml
           # Unmapped paths run both, except documentation and licences.
           mapping: |
