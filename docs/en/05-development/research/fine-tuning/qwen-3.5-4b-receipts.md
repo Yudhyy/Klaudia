@@ -51,6 +51,6 @@ Document extraction has separate settings from the main agent. The backend
 supports a self-hosted Qwen extraction endpoint through `KIE_MODEL`,
 `VLLM_KIE_ENDPOINT`, and `VLLM_KIE_API_KEY`. The fine-tuned model is an option.
 
-See the [environment template](https://github.com/Yudhyy/Klaudia/blob/development/.env.template) for provider settings.
+See the [environment template](https://github.com/Yudhyy/Klaudia/blob/main/.env.template) for provider settings.
 
 [^research]: The dataset and the modeling and training code are private to the maintainer. For more information, contact [yudhymccodey@gmail.com](mailto:yudhymccodey@gmail.com).
